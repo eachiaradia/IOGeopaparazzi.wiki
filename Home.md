@@ -1,5 +1,5 @@
 # Welcome to the IOGeopaparazzi wiki!
-The aim of this plug in is to provide a simplified interface to manage geospatial information from/to [Geopaparazzi](www.geopaparazzi.eu).
+The aim of this plug in is to provide a simplified interface to manage geospatial information from/to [Geopaparazzi](http://geopaparazzi.github.io/geopaparazzi/).
 
 At this stage, the plugin is experimental and use it at your own risk!
 
