@@ -12,7 +12,7 @@ Images and thumbnails included in the gpap file, will be saved under the “imag
 
 All the vector layers (the image positions, the notes and the forms, the tracks and the bookmarks) are loaded in the QGIS project as temporary files.
 
-![gpap to layers in QGIS](IOGeopaparazzi/wiki/gpap2layer.gif)
+![gpap to layers in QGIS](https://github.com/eachiaradia/IOGeopaparazzi/blob/master/wiki/gpap2layer.gif)
 
 ## vector layers to sqlite
 The geoalgorithm exports all the selected vector layers loaded in the QGIS project in a single spatialite database (SQLITE). The required parameters are the list of vector layers to be exported and the name of the new spatialite file that will be saved.
