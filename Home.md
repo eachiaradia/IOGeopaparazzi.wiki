@@ -1,3 +1,5 @@
+_**this page is really under construction!**_
+
 # Welcome to the IOGeopaparazzi wiki!
 The aim of this plug in is to provide a simplified interface to manage geospatial information from/to [Geopaparazzi](http://geopaparazzi.github.io/geopaparazzi/).
 
@@ -11,8 +13,10 @@ The geoalgorithm requires two parameters. One is the path to the gpap file and t
 Images and thumbnails included in the gpap file, will be saved under the “images” and the “thumbnails” folders respectively.
 
 All the vector layers (the image positions, the notes and the forms, the tracks and the bookmarks) are loaded in the QGIS project as temporary files.
-
+### Import a gpap file
 ![gpap to layers in QGIS](https://github.com/eachiaradia/IOGeopaparazzi/blob/master/wiki/gpap2layer.gif)
+### Open an image (and rotate it if necessary) 
+![gpap to layers in QGIS](https://github.com/eachiaradia/IOGeopaparazzi/blob/master/wiki/openimage.gif)
 
 ## vector layers to sqlite
 The geoalgorithm exports all the selected vector layers loaded in the QGIS project in a single spatialite database (SQLITE). The required parameters are the list of vector layers to be exported and the name of the new spatialite file that will be saved.
