@@ -22,7 +22,8 @@ All the vector layers (the image positions, the notes and the forms, the tracks 
 The geoalgorithm exports all the selected vector layers loaded in the QGIS project in a single spatialite database (SQLITE). The required parameters are the list of vector layers to be exported and the name of the new spatialite file that will be saved.
 
 To load the spatialite database in the Geopaparazzi project please refer to this [instructions](http://geopaparazzi.github.io/geopaparazzi/maps.html#overlay-maps).
-## canvans layers to MBTiles
+
+## canvas layers to MBTiles
 The geoalgorithm exports all the selected layers loaded in the QGIS project in a single tiles database ([MBTILES](https://github.com/mapbox/mbtiles-spec)). The required parameters are: the extend to the map to be exported, the minimum and the maximum scale factor to be used (see [details](http://wiki.openstreetmap.org/wiki/Zoom_levels)), the tile dimension and the admissible maximum number of tiles.
 To load the MBTILES file in the Geopaparazzi project please refer to this [instructions](http://geopaparazzi.github.io/geopaparazzi/main_view_menu.html#select-tile-source).
 ## Known issues
@@ -37,7 +38,7 @@ Images are not automatically rotated after creation. You can manually rotate ima
 Some attributes tables can induce errors when generating the spatialite database. Please consider to reduce the number of attributes to the minimum strictly necessary and avoid “special” characters.
 
 Input memory layers are not supported at the moment. I’m working to manage this issues better.
-### canvans layers to MBTiles
+### canvas layers to MBTiles
 The process required a lot of time to create large number of tiles. Be patient!
 
 At the moment, labels are exported but overlapping can be present
