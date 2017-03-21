@@ -11,7 +11,8 @@ The IO Geopaparazzi plug-in adds three geoalgorithms to the processing framework
 1) [Gpap to vector layers](#gpap-to-vector-layers)
 2) [Vector layers to sqlite](#vector-layers-to-sqlite)
 3) [Canvas layers to MBTiles](#canvas-layers-to-mbtiles)
-4) [Known issues](#known issues)
+4) [Known issues](#known-issues)
+5) [Credits](#credits)
 
 ## Gpap to vector layers
 The geoalgorithm requires two parameters. One is the path to the gpap file and the second is the path where will be created the “images” and the “thumbnails” folders.
@@ -37,7 +38,7 @@ In this example, the geoalgorithm is used to export to vector layer (point and l
 ## Canvas layers to MBTiles
 The geoalgorithm exports all the selected layers loaded in the QGIS project in a single tiles database ([MBTILES](https://github.com/mapbox/mbtiles-spec)). The required parameters are: the extend to the map to be exported, the minimum and the maximum scale factor to be used (see [details](http://wiki.openstreetmap.org/wiki/Zoom_levels)), the tile dimension and the admissible maximum number of tiles.
 To load the MBTILES file in the Geopaparazzi project please refer to this [instructions](http://geopaparazzi.github.io/geopaparazzi/main_view_menu.html#select-tile-source).
-### Ex4: export all visible layers in the map to mbtiles
+### Ex.4: export all visible layers in the map to mbtiles
 In this example, the geoalgorithm is used to export all layers visible in the map (a vector layer of line and a WMS) to a mbtiles file. In this case, I set the extent of the exported area to the map extent and zoom levels are optimal for small village. The geoalgorithm needs some time to be concluded.
 
 ![gpap to layers in QGIS](https://github.com/eachiaradia/IOGeopaparazzi/blob/master/wiki/createtiles.gif)
