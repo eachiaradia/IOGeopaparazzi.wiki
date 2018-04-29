@@ -5,6 +5,10 @@ At this stage, the plugin is experimental and you can use it at your own risk!
 
 The IO Geopaparazzi plug-in shares some new functions to operate with Geopaparazzi, in particular to “read” the gpap file (the file where Geopaparazzi saves all the recorded data, e.g. notes, forms, tracks, images and bookmarks) and prepare the base maps to be loaded as background in the Geopaparazzi project.
 
+**Very important! First at all, you must activate the IO geopaparazzi provider under: Processing menu --> Processing option --> Providers --> Import/export from/to Geopaparazzi**
+
+**Then, you can access to the functions under the “IO Geopaparazzi” group in the processing framework** 
+
 The IO Geopaparazzi plug-in adds three geoalgorithms to the processing framework under the “IO Geopaparazzi” group.
 1) [Gpap to vector layers](#gpap-to-vector-layers)
 2) [Vector layers to sqlite](#vector-layers-to-sqlite)
