@@ -39,7 +39,7 @@ In this example, the geoalgorithm is used to export all the vector layer (point 
 
 ## Canvas layers to MBTiles
 The geoalgorithm exports all the selected layers loaded in the QGIS project in a single tiles database ([MBTILES](https://github.com/mapbox/mbtiles-spec)). The required parameters are: the extend to the map to be exported, the minimum and the maximum scale factor to be used (see [details](http://wiki.openstreetmap.org/wiki/Zoom_levels)), the tile dimension and the admissible maximum number of tiles (to exclude long time running).
-To load the MBTILES file in the Geopaparazzi project please refer to this [instructions](http://geopaparazzi.github.io/geopaparazzi/main_view_menu.html#select-tile-source).
+To load the MBTILES file in the Geopaparazzi project please refer to this [instructions](https://geopaparazzi.github.io/geopaparazzi/#_mbtiles).
 ### Ex.4: export all visible layers in the map to mbtiles
 In this example, the geoalgorithm is used to export all layers visible in the map (a vector layer of lines and a WMS with transparency) to a mbtiles file. In this case, the extent of the exported area is set to the map extent and zoom levels are optimal for small village. The geoalgorithm needs some time to be concluded.
 
